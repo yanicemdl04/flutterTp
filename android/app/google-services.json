@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1001355826576",
+    "project_id": "l4fasi",
+    "storage_bucket": "l4fasi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1001355826576:android:1392b718c40c3fd7944f15",
+        "android_client_info": {
+          "package_name": "com.example.flutterapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0pPor5zr5-JVI7o5DdlltSVPVC0Ko5-Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
